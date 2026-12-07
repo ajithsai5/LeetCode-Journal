@@ -8,7 +8,7 @@ A personal log of LeetCode problem-solving practice. Each problem lives in its o
 
 ## Progress
 
-**Total solved: 77** &nbsp;|&nbsp; 15 Easy &nbsp;·&nbsp; 46 Medium &nbsp;·&nbsp; 16 Hard &nbsp;|&nbsp; Streak started: Jun 13, 2026
+**Total solved: 80** &nbsp;|&nbsp; 16 Easy &nbsp;·&nbsp; 48 Medium &nbsp;·&nbsp; 16 Hard &nbsp;|&nbsp; Streak started: Jun 13, 2026
 
 ---
 
@@ -93,12 +93,15 @@ A personal log of LeetCode problem-solving practice. Each problem lives in its o
 | 75 | [Sort Colors](./75-sort-colors) | Medium | Sep 01, 2026 | 0 ms (100.00%) | 19.4 MB (23.21%) | [Python](./75-sort-colors/sort-colors.py) |
 | 76 | [Minimum Window Substring](./76-minimum-window-substring) | Hard | Dec 05, 2026 | 53 ms (91.53%) | 19.7 MB (19.99%) | [Python](./76-minimum-window-substring/minimum-window-substring.py) |
 | 77 | [Combinations](./77-combinations) | Medium | Dec 05, 2026 | 80 ms (91.70%) | 61.6 MB (14.01%) | [Python](./77-combinations/combinations.py) |
+| 78 | [Subsets](./78-subsets) | Medium | Dec 06, 2026 | 1 ms (18.14%) | 19.3 MB (68.96%) | [Python](./78-subsets/subsets.py) |
+| 79 | [Word Search](./79-word-search) | Medium | Dec 06, 2026 | 1 ms (98.75%) | 19.5 MB (8.32%) | [Python](./79-word-search/word-search.py) |
+| 217 | [Contains Duplicate](./217-contains-duplicate) | Easy | Dec 05, 2026 | 18 ms (44.78%) | 33.2 MB (27.05%) | [Python](./217-contains-duplicate/contains-duplicate.py) |
 
 ---
 
 ## Topics Covered
 
-- **Hash Map** – Two Sum, Roman to Integer, Valid Sudoku, Group Anagrams
+- **Hash Map** – Two Sum, Roman to Integer, Valid Sudoku, Group Anagrams, Contains Duplicate
 - **Linked List** – Add Two Numbers, Remove Nth Node From End of List, Merge Two Sorted Lists, Merge k Sorted Lists, Swap Nodes in Pairs, Reverse Nodes in k-Group, Rotate List
 - **Sliding Window** – Longest Substring Without Repeating Characters, Substring with Concatenation of All Words, Minimum Window Substring
 - **Binary Search / Divide & Conquer** – Median of Two Sorted Arrays, Merge k Sorted Lists, Search in Rotated Sorted Array, Find First and Last Position of Element in Sorted Array, Search Insert Position, Pow(x, n), Sqrt(x), Search a 2D Matrix
@@ -106,11 +109,11 @@ A personal log of LeetCode problem-solving practice. Each problem lives in its o
 - **String Manipulation** – Zigzag Conversion, String to Integer (atoi), Longest Common Prefix, Find the Index of the First Occurrence in a String, Count and Say, Length of Last Word, Valid Number, Add Binary, Text Justification
 - **Math / Greedy** – Reverse Integer, Palindrome Number, Integer to Roman, Divide Two Integers, Multiply Strings, Jump Game II, Jump Game, Permutation Sequence, Plus One
 - **Two Pointers** – Container With Most Water, 3Sum, 3Sum Closest, 4Sum, Remove Nth Node From End of List, Remove Duplicates from Sorted Array, Next Permutation, Trapping Rain Water, Wildcard Matching, Remove Element, Sort Colors
-- **Backtracking** – Letter Combinations of a Phone Number, Generate Parentheses, Sudoku Solver, Combination Sum, Combination Sum II, Permutations, Permutations II, N-Queens, N-Queens II, Combinations
+- **Backtracking** – Letter Combinations of a Phone Number, Generate Parentheses, Sudoku Solver, Combination Sum, Combination Sum II, Permutations, Permutations II, N-Queens, N-Queens II, Combinations, Subsets, Word Search
 - **Stack** – Valid Parentheses, Longest Valid Parentheses, Simplify Path
 - **Heap / Priority Queue** – Merge k Sorted Lists
 - **Array (In-place / Index Marking)** – First Missing Positive
-- **Matrix** – Rotate Image, Spiral Matrix, Spiral Matrix II, Set Matrix Zeroes
+- **Matrix** – Rotate Image, Spiral Matrix, Spiral Matrix II, Set Matrix Zeroes, Word Search
 - **Intervals** – Merge Intervals, Insert Interval
 
 ---
@@ -127,4 +130,4 @@ A personal log of LeetCode problem-solving practice. Each problem lives in its o
 
 ---
 
-*Last updated: Dec 05, 2026*
+*Last updated: Dec 07, 2026*
