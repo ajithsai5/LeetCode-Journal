@@ -8,7 +8,7 @@ A personal log of LeetCode problem-solving practice. Each problem lives in its o
 
 ## Progress
 
-**Total solved: 80** &nbsp;|&nbsp; 16 Easy &nbsp;·&nbsp; 48 Medium &nbsp;·&nbsp; 16 Hard &nbsp;|&nbsp; Streak started: Jun 13, 2026
+**Total solved: 86** &nbsp;|&nbsp; 17 Easy &nbsp;·&nbsp; 51 Medium &nbsp;·&nbsp; 18 Hard &nbsp;|&nbsp; Streak started: Jun 13, 2026
 
 ---
 
@@ -95,6 +95,12 @@ A personal log of LeetCode problem-solving practice. Each problem lives in its o
 | 77 | [Combinations](./77-combinations) | Medium | Dec 05, 2026 | 80 ms (91.70%) | 61.6 MB (14.01%) | [Python](./77-combinations/combinations.py) |
 | 78 | [Subsets](./78-subsets) | Medium | Dec 06, 2026 | 1 ms (18.14%) | 19.3 MB (68.96%) | [Python](./78-subsets/subsets.py) |
 | 79 | [Word Search](./79-word-search) | Medium | Dec 06, 2026 | 1 ms (98.75%) | 19.5 MB (8.32%) | [Python](./79-word-search/word-search.py) |
+| 80 | [Remove Duplicates from Sorted Array II](./80-remove-duplicates-from-sorted-array-ii) | Medium | Dec 07, 2026 | 0 ms (100.00%) | 21.1 MB (16.59%) | [Python](./80-remove-duplicates-from-sorted-array-ii/remove-duplicates-from-sorted-array-ii.py) |
+| 81 | [Search in Rotated Sorted Array II](./81-search-in-rotated-sorted-array-ii) | Medium | Dec 07, 2026 | 0 ms (100.00%) | 19.7 MB (19.83%) | [Python](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.py) |
+| 82 | [Remove Duplicates from Sorted List II](./82-remove-duplicates-from-sorted-list-ii) | Medium | Dec 07, 2026 | 0 ms (100.00%) | 19 MB (97.01%) | [Python](./82-remove-duplicates-from-sorted-list-ii/remove-duplicates-from-sorted-list-ii.py) |
+| 83 | [Remove Duplicates from Sorted List](./83-remove-duplicates-from-sorted-list) | Easy | Dec 12, 2026 | 0 ms (100.00%) | 19.2 MB (31.53%) | [Python](./83-remove-duplicates-from-sorted-list/remove-duplicates-from-sorted-list.py) |
+| 84 | [Largest Rectangle in Histogram](./84-largest-rectangle-in-histogram) | Hard | Dec 12, 2026 | 115 ms (78.87%) | 31 MB (70.36%) | [Python](./84-largest-rectangle-in-histogram/largest-rectangle-in-histogram.py) |
+| 85 | [Maximal Rectangle](./85-maximal-rectangle) | Hard | Dec 12, 2026 | 30 ms (96.40%) | 24.4 MB (83.88%) | [Python](./85-maximal-rectangle/maximal-rectangle.py) |
 | 217 | [Contains Duplicate](./217-contains-duplicate) | Easy | Dec 05, 2026 | 18 ms (44.78%) | 33.2 MB (27.05%) | [Python](./217-contains-duplicate/contains-duplicate.py) |
 
 ---
@@ -102,18 +108,18 @@ A personal log of LeetCode problem-solving practice. Each problem lives in its o
 ## Topics Covered
 
 - **Hash Map** – Two Sum, Roman to Integer, Valid Sudoku, Group Anagrams, Contains Duplicate
-- **Linked List** – Add Two Numbers, Remove Nth Node From End of List, Merge Two Sorted Lists, Merge k Sorted Lists, Swap Nodes in Pairs, Reverse Nodes in k-Group, Rotate List
+- **Linked List** – Add Two Numbers, Remove Nth Node From End of List, Merge Two Sorted Lists, Merge k Sorted Lists, Swap Nodes in Pairs, Reverse Nodes in k-Group, Rotate List, Remove Duplicates from Sorted List II, Remove Duplicates from Sorted List
 - **Sliding Window** – Longest Substring Without Repeating Characters, Substring with Concatenation of All Words, Minimum Window Substring
-- **Binary Search / Divide & Conquer** – Median of Two Sorted Arrays, Merge k Sorted Lists, Search in Rotated Sorted Array, Find First and Last Position of Element in Sorted Array, Search Insert Position, Pow(x, n), Sqrt(x), Search a 2D Matrix
+- **Binary Search / Divide & Conquer** – Median of Two Sorted Arrays, Merge k Sorted Lists, Search in Rotated Sorted Array, Find First and Last Position of Element in Sorted Array, Search Insert Position, Pow(x, n), Sqrt(x), Search a 2D Matrix, Search in Rotated Sorted Array II
 - **Dynamic Programming** – Longest Palindromic Substring, Regular Expression Matching, Longest Valid Parentheses, Maximum Subarray, Unique Paths, Unique Paths II, Minimum Path Sum, Climbing Stairs, Edit Distance
 - **String Manipulation** – Zigzag Conversion, String to Integer (atoi), Longest Common Prefix, Find the Index of the First Occurrence in a String, Count and Say, Length of Last Word, Valid Number, Add Binary, Text Justification
 - **Math / Greedy** – Reverse Integer, Palindrome Number, Integer to Roman, Divide Two Integers, Multiply Strings, Jump Game II, Jump Game, Permutation Sequence, Plus One
-- **Two Pointers** – Container With Most Water, 3Sum, 3Sum Closest, 4Sum, Remove Nth Node From End of List, Remove Duplicates from Sorted Array, Next Permutation, Trapping Rain Water, Wildcard Matching, Remove Element, Sort Colors
+- **Two Pointers** – Container With Most Water, 3Sum, 3Sum Closest, 4Sum, Remove Nth Node From End of List, Remove Duplicates from Sorted Array, Next Permutation, Trapping Rain Water, Wildcard Matching, Remove Element, Sort Colors, Remove Duplicates from Sorted Array II
 - **Backtracking** – Letter Combinations of a Phone Number, Generate Parentheses, Sudoku Solver, Combination Sum, Combination Sum II, Permutations, Permutations II, N-Queens, N-Queens II, Combinations, Subsets, Word Search
-- **Stack** – Valid Parentheses, Longest Valid Parentheses, Simplify Path
+- **Stack / Monotonic Stack** – Valid Parentheses, Longest Valid Parentheses, Simplify Path, Largest Rectangle in Histogram, Maximal Rectangle
 - **Heap / Priority Queue** – Merge k Sorted Lists
 - **Array (In-place / Index Marking)** – First Missing Positive
-- **Matrix** – Rotate Image, Spiral Matrix, Spiral Matrix II, Set Matrix Zeroes, Word Search
+- **Matrix** – Rotate Image, Spiral Matrix, Spiral Matrix II, Set Matrix Zeroes, Word Search, Maximal Rectangle
 - **Intervals** – Merge Intervals, Insert Interval
 
 ---
@@ -130,4 +136,4 @@ A personal log of LeetCode problem-solving practice. Each problem lives in its o
 
 ---
 
-*Last updated: Dec 07, 2026*
+*Last updated: Dec 14, 2026*
